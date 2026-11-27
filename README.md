@@ -65,7 +65,7 @@ export KOKIC_AGY="$(command -v agy)"
 ### 2. Clone and create your portal login
 
 ```bash
-git clone https://github.com/vikrant-project/kokic-agent.git
+git clone https://github.com/dreamagent-xyz/kokic-agent.git
 cd kokic-agent
 bash start.sh --setup
 ```
